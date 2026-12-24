@@ -1,7 +1,7 @@
 
 
 <div align="center">
-  <img src="./banner.png" alt="Evette Ahdy Attia - Professional Banner" width="100%">
+  <img src="./profile-banner.webp" alt="Evette Ahdy Attia - Professional Banner" width="100%">
 </div>
 
 
