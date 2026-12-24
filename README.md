@@ -1,11 +1,9 @@
 
+
 <div align="center">
+  <img src="./banner.png" alt="Evette Ahdy Attia - Professional Banner" width="100%">
+</div>
 
-# Hi, I'm Evette Ahdy Attia 👋
-
-### Telecommunications & IT Engineer
-
-**IT & Networking | Data Analytics | Business Intelligence | WordPress Development**
 
 ![Location](https://img.shields.io/badge/Location-Cairo%2C%20Egypt-07182D?style=for-the-badge)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Evette%20Ahdy-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evette-ahdy/)
